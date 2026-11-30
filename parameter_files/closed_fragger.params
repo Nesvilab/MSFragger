@@ -93,10 +93,10 @@ report_alternative_proteins = 1			# Report alternative proteins for peptides tha
 
 precursor_charge = 1 4			# Assumed range of potential precursor charge states. Only relevant when override_charge is set to 1.
 override_charge = 0			# Ignores precursor charge and uses charge state specified in precursor_charge range (0 or 1).
+precursor_mz_range = 300.0 1800.0			# Observed precursor m/z range to search. With data_type 0 (DDA), spectra outside it are not searched; with data_type 1, 2 or 3 (DIA, DDA+), isolation windows are narrowed to it.
 
 digest_min_length = 7			# Minimum length of peptides to be generated during in-silico digestion.
 digest_max_length = 50			# Maximum length of peptides to be generated during in-silico digestion.
-digest_mass_range = 500.0 5000.0			# Mass range of peptides to be generated during in-silico digestion in Daltons.
 max_fragment_charge = 2			# Maximum charge state for theoretical fragments to match (1-4).
 
 track_zero_topN = 0			# Track top N unmodified peptide results separately from main results internally for boosting features.
