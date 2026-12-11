@@ -64,14 +64,14 @@ MSFragger is currently integrated or supported by the following software project
 - [Percolator](http://percolator.ms/)
 - [Mokapot](https://github.com/wfondrie/mokapot)
 - [Thermo Scientific Proteome Discoverer Node](https://www.nesvilab.org/PD-Nodes/)
-- [Scaffold](https://support.proteomesoftware.com/hc/en-us/articles/360058590492-Running-MSFragger-through-Scaffold)
+- [Scaffold](https://support.proteomesoftware.com/hc/en-us/articles/360058590492-Running-MSFragger-and-Sage-through-Scaffold)
 - [FragPipe](https://fragpipe.nesvilab.org/)
 - [DIA-Umpire](https://diaumpire.nesvilab.org/)
 - [Crystal-C](https://www.nesvilab.org/Crystal-C/)
 - [MSBooster](https://github.com/Nesvilab/MSBooster)
 - [Philosopher](https://philosopher.nesvilab.org/)
 - [PTM-Shepherd](https://ptmshepherd.nesvilab.org/)
-- [EasyPQP](https://github.com/Nesvilab/easypqp)
+- [EasyPQP](https://github.com/grosenberger/easypqp)
 
 
 ### How to Cite
@@ -84,4 +84,4 @@ MSFragger is currently integrated or supported by the following software project
 - Yu, F., Deng, Y., & Nesvizhskii, A. I. (2025). MSFragger-DDA+ Enhances Peptide Identification Sensitivity with Full Isolation Window Search. Nature Communications, 16, 3329.
 
 
-For other tools developed by the Nesvizhskii lab, see our website [www.nesvilab.org](http://www.nesvilab.org)
+For other tools developed by the Nesvizhskii lab, see our website [www.nesvilab.org](https://www.nesvilab.org)
