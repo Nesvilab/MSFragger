@@ -70,7 +70,7 @@ MSFragger is currently integrated or supported by the following software project
 - [Crystal-C](https://www.nesvilab.org/Crystal-C/)
 - [MSBooster](https://github.com/Nesvilab/MSBooster)
 - [Philosopher](https://philosopher.nesvilab.org/)
-- [PTM-Shepherd](https://ptmshepherd.nesvilab.org/)
+- [PTM-Shepherd](https://github.com/Nesvilab/PTM-Shepherd)
 - [EasyPQP](https://github.com/grosenberger/easypqp)
 
 
